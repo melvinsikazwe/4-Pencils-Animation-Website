@@ -1,4 +1,38 @@
 *{box-sizing: border-box;}
+
+:root{
+    /*Brand colors*/
+    --Orange-yellwo:#f7b12c;
+    --light-blue:#3a9efc;
+    --dark-blue:#0A1D82;
+    --white:#f2e9e3;
+
+    /*Text colors*/
+    --color-text-light:#f2e9e3;
+    --color-text-dark:#151515;
+    --muted-color:rgb(179, 182, 188);
+     
+    /* Typography */
+     --font-primary:Verdana, Geneva, Tahoma, sans-serif;
+
+    --font-size-normal: 0.5em;
+    --font-size-heading: 1em;
+    --font-size-large: 2em;
+
+
+    /*background colors*/
+    --color-background-light:#f2e9e3;
+    --color-background-dark:#151515;
+
+    /*spacing and sizing */
+    --border-radius-normal: 20px;
+    --gap-space:20px;
+
+    /* Layout */
+    --container-width: 1200px;
+       
+}
+
 body{
     margin: 0px auto;
     min-height: 100vh; 
