@@ -1,0 +1,25 @@
+
+# Large production media
+/videos/
+/images/
+
+# Private inquiry submissions
+/Uploads/inquiries/
+
+# Database configuration and credentials
+/config/database.php
+
+# Environment variables
+.env
+.env.*
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies
+node_modules/

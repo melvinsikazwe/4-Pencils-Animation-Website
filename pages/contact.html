@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Client Inquiry Form</title>
+    <link rel="icon" type="image/png" href="images/fevicon.png">
+    <link rel="stylesheet" href="styles_v2.1.css">
+</head>
+
+<body>
+    
+<h1>Work With 4 Pencils</h1>
+<hr>
+
+<form action="fake.php" method="post" target="_blank" enctype="multipart/form-data">
+
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" minlength="4" size="20" placeholder="e.g Melvin Sikazwe" required><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" size="30" placeholder="e.g melvinsikazwe@gmail.com" required><br>
+
+    <label for="phone">Phone No.:</label>
+    <input type="tel" id="phone" name="phone"pattern="+[0-9]{3} [0-9]{9}" placeholder="+260 771226029" required><br>
+
+    <label for="orgName">Company/organization:</label>
+    <input type="text" id="orgName" name="organizationName" size="20" placeholder="e.g 4 pencils Animation"><br><br>
+
+    <label for="services"> <b><big>services </big> </b> </label><br>
+        <input type="checkbox" id="service1" name="service" value="3D Animation">
+        <label for="service1">3D Animation</label><br>
+    
+        <input type="checkbox" id="service2" name="service" value="2D Animation">
+        <label for="service2">2D Animation</label><br>
+
+        <input type="checkbox" id="service3" name="service" value="Motion Graphic">
+        <label for="service3"> Motion Graphic</label><br>
+
+        <input type="checkbox" id="service4" name="service" value="illustrations">
+        <label for="service4"> illustrations</label><br>
+
+        <input type="checkbox" id="service5" name="service" value="Video Editing">
+        <label for="service5"> Video Editing</label><br>
+
+        <input type="checkbox" id="service6" name="service" value="character Design">
+        <label for="service6"> character Design</label><br><br>
+    
+    <textarea name="ProjectDescription" placeholder="Project Description e.g We need a 60-second 3d Animation explaining Our New product" rows="5" cols="45"></textarea><br><br>
+
+    <label for="contact">Preferred Contact Method</label>
+    <select id="contact" name="PreferredContactMethod">
+         <option value="Email">Email</option>
+         <option value="WhatsApp">WhatsApp</option>
+         <option value="Phone">Phone</option>
+    </select><br>
+
+    <input type="checkbox" id="agree" required name="agreeToBecontacted">
+    <label for="agree" >I agree to be contacted by 4 Pencils Animation Studio</label><br><br>
+
+    <label for="file">Any additional files you would like us to see</label>
+    <input type="file" name="file" id="file" accept=".png,.jpeg, .pdf, .doc" multiple><br>
+
+    <button type="submit">Send inquiry</button>
+    <input type="reset"><br><br>
+
+    <a href="index.html">Back to Home</a>
+
+</form>
+
+</body>
+</html>
