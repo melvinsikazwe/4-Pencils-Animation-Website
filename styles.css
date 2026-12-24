@@ -1,32 +1,35 @@
-*{box-sizing: border-box;}
-
 :root{
     /*Brand colors*/
-    --Orange-yellwo:#f7b12c;
-    --light-blue:#3a9efc;
-    --dark-blue:#0A1D82;
-    --white:#f2e9e3;
+    --color-brand-orange: #f7b12c;
+    --color-brand-blue: #3a9efc;
+    --color-brand-dark-blue: #0a1d82;
+    --color-brand-white: #f2e9e3;
 
     /*Text colors*/
-    --color-text-light:#fbf6f3;
-    --color-text-dark:#151515;
-    --muted-color:rgb(201, 202, 205);
+    --color-text-light: #fbf6f3;
+    --color-text-dark: #151515;
+    --color-text-muted: rgb(201, 202, 205);
      
     /* Typography */
-     --font-primary:Verdana, Geneva, Tahoma, sans-serif;
+     --font-primary: Verdana, Geneva, Tahoma, sans-serif;
 
     --font-size-normal: 1em;
     --font-size-heading: 1.5em;
     --font-size-large: 2em;
 
-
     /*background colors*/
-    --color-background-light:#f2e9e3;
-    --color-background-dark:#000000;
 
-    /*spacing and sizing */
-    --border-radius-normal: 20px;
-    --gap-space:20px;
+    --color-background-light: #f2e9e3;
+    --color-background-dark: #000000;
+
+    /*spacing */
+    --spacing-small: 10px;
+    --spacing-medium: 20px;
+    --spacing-large: 40px;
+
+      /*COMPONENTS */
+       --border-radius-normal: 20px;
+
 
     /* Layout */
     --container-width: 1200px;   
@@ -34,15 +37,17 @@
 
 /*Global Styles*/
 
+*{box-sizing: border-box;}
+
 body{
-    margin: 0px auto;
+    margin: 0px;
     min-height: 100vh; 
     background-color: var(--color-background-dark);
 
 }
 
 a{ 
-    color: var(--muted-color);
+    color: var(--color-text-muted);
     text-decoration: none;
     transition: color 0.3s ease;
     font-size: var(--font-size-normal);
@@ -50,23 +55,13 @@ a{
 
 a:hover{
     color: var(--color-text-light);
-    text-shadow: 2px 2px 3px var(--light-blue);
+    text-shadow: 2px 2px 3px var(--color-brand-blue);
     cursor: pointer;
     transition: color 0.2s ease;
 }
 
-header{  /*header*/
-    background-color: var(--color-background-dark);
-    min-height: 120px;
-    overflow: hidden;
-}
-.container-section{ 
-    max-width: 1400px;
-    margin: 0 auto;
-    height: 100%;
-    padding: 20px;
-    /*border: 10px solid greenyellow; */
-}
+
+
 img{ 
     width:100%;
     object-fit: cover;
@@ -75,18 +70,26 @@ ul{
     list-style: none;
 }
 
-li{
-    margin-bottom:15px;
-}
-
     /*componets*/
 
-nav .nav-container{     /*navconatiner*/
+.container-section{ 
+    max-width: 1400px;
     margin: 0 auto;
+    height: 100%;
+    padding: 20px;
+    /*border: 10px solid greenyellow; */
+}
+
+header{  /*header*/
+    background-color: var(--color-background-dark);
+    min-height: 120px;
+    overflow: hidden;
+}
+
+nav .nav-container{     /*navconatiner*/
     display: flex;
     align-items: center;
     justify-content:space-between;
-    max-width: 1400px;
     min-height: 10dvh;
     border: 10px solid greenyellow;
     gap:10px;
@@ -149,7 +152,7 @@ nav ul{
    margin-bottom: 50px;
 }
 .section-text ul{        /*Hero buttons*/
-    gap:var(--gap-space);
+    gap:var(--spacing-medium);
     display: flex;
     justify-content: center;
 }
@@ -161,7 +164,7 @@ nav ul{
 }
 
 .section-text a:hover{
-     box-shadow: 2px 8px 20px var(--light-blue);
+     box-shadow: 2px 8px 20px var(--color-brand-blue);
      font-size: 17px;
 }
 
@@ -189,7 +192,7 @@ nav ul{
 
 .service-list li a{
     font-weight: bold;
-    color: var(--light-blue);
+    color: var(--color-brand-blue);
     font-size: larger;
 }
 
@@ -296,7 +299,7 @@ nav ul{
 }
 
 .partners-container li{  /*image placeholder*/
-    width: 120px;
+    max-width: 120px;
     aspect-ratio: 1;
     
     border: 2px solid rgba(0, 0, 0, 0.108);
@@ -329,12 +332,8 @@ footer{      /*Footer section*/
 
 .footer-container{
    /* border: 10px solid rgb(163, 57, 57); */
-    max-width: 1400px;
-    margin: 0px auto;
     min-height: 10dvh;
-
     display: flex;
-
     justify-content: space-around;
     align-items: center;
     text-align: center;
@@ -373,7 +372,7 @@ footer{      /*Footer section*/
 
 .footer-container button{
     border-radius: var(--border-radius-normal);
-    background-color: var(--dark-blue);
+    background-color: var(--color-brand-dark-blue);
     padding: 10px;
 }
 
@@ -647,9 +646,8 @@ input[type="text"], textarea,input[type="tel"], input[type="email"] {
     to{ transform: translateX(0); }
 }
 
-/* Pause 
+/*Pause 
 .grid-section2:hover .gridSlide1,
 .grid-section2:hover .gridSlide2{
     animation-play-state: paused;
 }*/
-
