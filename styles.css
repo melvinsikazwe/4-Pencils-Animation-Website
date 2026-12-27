@@ -88,14 +88,28 @@ ul, ol {
     margin: 0;
 }
 
-    /*Reusable CSS classes*/
 
+/*----Reusable CSS classes----*/
 .container-section{ 
     max-width:var(--container-width);
     margin: 0 auto;
     height: 100%;
     padding: 20px;
     /*border: 10px solid greenyellow; */
+}
+
+ /*----Resuable Section----*/
+ .section{      
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+
+ } 
+
+.align-center{
+    align-items: center;
+    align-content: center;
+
 }
 
 header{  /*header*/
@@ -141,9 +155,6 @@ nav ul{
 /*video-section*/
 .hero-section{       
     min-height: 90dvh;
-    overflow: hidden;
-    position: relative;
-
     justify-items: center;
     align-items: center;  
 }
@@ -191,13 +202,10 @@ nav ul{
 /*service-section*/
 
 .service-section{ 
-    width: 100%;
     min-height: 70dvh;
-    overflow: hidden;
-    position: relative;
     background:linear-gradient(to right, rgba(252, 252, 252, 0.988), rgba(255, 255, 255, 0.851),rgba(200, 199, 199, 0.281));
-    
 }
+
 .service-section img{
     height:100%;
     z-index: -1;
@@ -222,17 +230,10 @@ nav ul{
 }
 
 /*aboutUs-section*/
-
 .aboutUs-section{ 
-    width: 100%;
     min-height: 30dvh;
-    overflow: hidden;
     color: white;
-
-    position: relative;
     background:black;
-    align-items: center;
-    align-content: center;
 }
 
 .sidebyside-container{
@@ -308,11 +309,7 @@ nav ul{
 .partners{ 
     width: 100%;
     min-height:20dvh;
-
     background-color:rgb(255, 255, 255) ;
-    align-items: center;
-    align-content: center;
-    
 }
 
 .partners-container{
@@ -326,7 +323,9 @@ nav ul{
     
 }
 
-.partners-container li{  /*image placeholder*/
+  /*image placeholder*/
+
+.partners-container li{
     max-width: 120px;
     aspect-ratio: 1;
     
@@ -456,12 +455,10 @@ form{
     margin: 20px auto;
 
     justify-items: center;
-
-    
 }
+
 .input-block{
-    
-    /*border: 2px solid rgb(77, 255, 0);*/
+     /*border: 2px solid rgb(77, 255, 0);*/
 }
 
 input[type="text"], textarea,input[type="tel"], input[type="email"] {
