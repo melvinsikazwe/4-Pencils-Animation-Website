@@ -76,7 +76,7 @@ a:hover{
 
 img {
     width: 100%;
-    height: auto;
+    height: 100%;
     object-fit: cover;
 }
 
@@ -112,6 +112,21 @@ ul, ol {
 
 }
 
+/*---Resuable Componets---*/
+.circle-wrapper{
+    max-width: 120px;
+    border-radius: 50%;
+    
+   
+    aspect-ratio: 1;
+    overflow: hidden;
+    position: relative;
+
+    border: 2px solid rgba(0, 0, 0, 0.108);
+    box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.677);
+}
+
+
 header{  /*header*/
     background-color: var(--color-background-dark);
     min-height: 120px;
@@ -129,20 +144,10 @@ nav .nav-container{     /*navconatiner*/
      
 }
 
-.nav-logo {      /*logo placeholder*/
-    border-radius: 200px;
-    position: relative;
-    max-width: 100px;
-    aspect-ratio: 1;
-    overflow: hidden;
-}
 
-.nav-logo img{      /*logo*/
-    aspect-ratio: 1;  
-}
-
-nav .navigation{  /*navbar*/
+.navigation{  /*navbar*/
     display: flex;
+    gap:var(--spacing-large);
 }
 nav ul{
     display: flex;
@@ -321,29 +326,22 @@ nav ul{
     
 }
 
-  /*image placeholder*/
-
+  /*image wrapper*/
 .partners-container li{
-    max-width: 120px;
-    aspect-ratio: 1;
-    
-    border: 2px solid rgba(0, 0, 0, 0.108);
-    box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.677);
-    border-radius: 200px;
-
     text-align: center;
     align-content: center;
     overflow: hidden;
     
 }
 
-.partners-container img{        /*image container*/
-    width: 55%;
+  /*image container*/
+.partners-container img{      
+    width: 100%;
     aspect-ratio: 1;
 }
 
-
-footer{      /*Footer section*/
+ /*Footer section*/
+footer{     
     max-width: 100%;
     min-height: 5dvh;
     margin: 0 auto;
@@ -381,17 +379,7 @@ footer{      /*Footer section*/
     padding: 20px;  
 }
 
-.footer-image{
-    /*border: 2px solid red;*/
-    border-radius: 200px;
-    position: relative;
 
-    
-    max-width: 120px;
-    aspect-ratio: 1;
-    overflow: hidden;
-    
-}
 
 .footer-container button{
     border-radius: var(--border-radius-normal);
@@ -404,9 +392,7 @@ footer{      /*Footer section*/
     
 }
 
-
 /*form*/
-
 .form-h1{
     text-align: center;
     background-color:rgb(0, 0, 0);
