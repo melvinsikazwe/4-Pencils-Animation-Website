@@ -258,8 +258,6 @@ nav ul{
 }
 
 .sidebyside-imageContainer img{
-    width:100%;
-    object-fit: cover;
     border-radius: 5px;
 }
 
@@ -342,7 +340,6 @@ nav ul{
 .partners-container img{        /*image container*/
     width: 55%;
     aspect-ratio: 1;
-    object-fit: cover;
 }
 
 
@@ -366,8 +363,7 @@ footer{      /*Footer section*/
     text-align: center;
 
     flex-wrap: wrap;
-    
-    
+     
 }
 
 .footer-container p{
@@ -404,9 +400,8 @@ footer{      /*Footer section*/
 }
 
 .img-container img{
-    width:100%;
     height:100%;
-    object-fit: cover; 
+    
 }
 
 
@@ -513,9 +508,7 @@ input[type="text"], textarea,input[type="tel"], input[type="email"] {
 }
 
 .box img{
-    width: 100%;
     height: 100%;
-    object-fit: cover;
     display: block;
 }
 
@@ -582,10 +575,7 @@ input[type="text"], textarea,input[type="tel"], input[type="email"] {
 .grid-section2>.grid-Container2 {
     display: flex;
     flex-direction: column;
-    
-    
 }
-
 
 .gridSlide1,
 .gridSlide2 {
