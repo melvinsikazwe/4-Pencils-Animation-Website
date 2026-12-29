@@ -1,12 +1,12 @@
 :root{
     /*Brand colors*/
     --color-brand-orange: #f7b12c;
-    --color-brand-blue: #3a9efc;
+    --color-brand-blue: rgb(54, 235, 238);
     --color-brand-dark-blue: #0a1d82;
     --color-brand-white: #f2e9e3;
 
     /*Text colors*/
-    --color-text-light: #fbf6f3;
+    --color-text-light: #ffffff;
     --color-text-dark: #151515;
     --color-text-muted: rgb(213, 214, 218);
      
@@ -68,10 +68,8 @@ a{
 a:hover{
     color: var(--color-text-light);
     text-shadow: 2px 2px 3px var(--color-brand-blue);
-
     cursor: pointer;
 }
-
 
 
 img {
@@ -134,6 +132,25 @@ ul, ol {
     position: absolute;
 }
 
+/*---Buttons---*/
+.button{
+    padding: 8px;
+    font-size:var(--font-size-normal);
+    border-radius: 20px;
+    border:2px solid white;
+
+    
+    color: var(--color-brand-white);
+    background-color: rgba(0, 0, 0, 0);
+    transition: 0.2s ease;
+    
+}
+
+.button:hover{
+    font-size: 1.07em;
+    color: var(--color-brand-white);
+}
+
 
 header{  /*header*/
     background-color: var(--color-background-dark);
@@ -141,19 +158,19 @@ header{  /*header*/
     overflow: hidden;
 }
 
-nav .nav-container{     /*navconatiner*/
+/*navconatiner*/
+nav .nav-container{     
     display: flex;
     align-items: center;
     justify-content:space-between;
     min-height: 10dvh;
-    border: 10px solid greenyellow;
+    /*border: 10px solid greenyellow;*/
     gap:10px;
-    padding: 20px 20px;
-     
+    padding: 20px 20px;  
 }
 
-
-.navigation{  /*navbar*/
+ /*---navbar---*/
+.navigation{ 
     display: flex;
     gap:var(--spacing-large);
 }
@@ -191,11 +208,13 @@ nav ul{
     justify-content: center;
 }
 
-.section-text a{        /*Hero buttons*/
+/*---Hero buttons---*/
+.section-text a{        
     border: 2px solid white;
     border-radius: var(--border-radius-normal);
     padding: 10px 20px;
     box-shadow: 0px 5px 20px rgba(18, 18, 18, 0.668);
+    transition: 0.2s ease;
 }
 
 .section-text a:hover{
@@ -267,16 +286,15 @@ nav ul{
     text-decoration: none;
     width: 50%;
     height: 80%;
-    
 }
+
 .sidebyside-textContainer a{
-    text-decoration: none;
-    color:rgb(54, 235, 238);
+    color:rgb(35, 152, 154);
     transition: color 0.5s ease;
 }
 
 .sidebyside-container a:hover{
-    color: rgb(184, 255, 41);
+    color: var(--color-brand-blue);
 }
 
 @media(max-width: 850px) {
@@ -293,12 +311,6 @@ nav ul{
   
 }
 
-#backtoHome{
-    /*background-color: rgb(74, 74, 70);*/
-    padding: 2px;
-    border-radius: 20px;
-    border:2px solid white;
-}
 
 /*Partners section*/
 
@@ -372,12 +384,9 @@ footer{
     padding: 20px;  
 }
 
-
-
 .footer-container button{
-    border-radius: var(--border-radius-normal);
     background-color: var(--color-brand-dark-blue);
-    padding: 10px;
+    border-color: #00000000;
 }
 
 .img-container img{
